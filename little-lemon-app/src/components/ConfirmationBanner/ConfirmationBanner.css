@@ -1,0 +1,26 @@
+.confirmation-banner {
+  margin-top: 2rem;
+  max-width: 480px;
+  background-color: #edefee;
+  border-left: 4px solid #495e57;
+  border-radius: 8px;
+  padding: 1.4rem 1.6rem;
+}
+
+.confirmation-banner h2 {
+  font-family: "Markazi Text", serif;
+  font-size: 1.8rem;
+  color: #495e57;
+}
+
+.confirmation-banner p {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.confirmation-banner ul {
+  margin-top: 0.9rem;
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+}

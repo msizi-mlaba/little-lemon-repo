@@ -1,0 +1,52 @@
+.site-header {
+  max-width: 846px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.4rem 2.5rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 800;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+}
+
+.logo-mark {
+  width: 26px;
+  height: 26px;
+}
+
+.main-nav {
+  display: flex;
+  gap: 2rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.main-nav a:hover {
+  color: #495e57;
+}
+
+/* Applied when a nav link's page matches the currently active page
+   (see the className logic in Header.jsx) */
+.active-link {
+  color: #495e57;
+  font-weight: 700;
+  border-bottom: 2px solid #f4ce14;
+}
+
+@media (max-width: 900px) {
+  .main-nav {
+    display: none;
+  }
+}

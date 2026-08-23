@@ -1,0 +1,64 @@
+.site-footer {
+  background-color: #e9ebfa;
+  padding: 3.5rem 2.5rem;
+}
+
+.footer-inner {
+  max-width: 846px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 2.5rem;
+}
+
+.footer-brand .logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 800;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+}
+
+.footer-brand .logo-mark {
+  width: 26px;
+  height: 26px;
+}
+
+.footer-brand .address,
+.footer-brand .phone {
+  font-size: 0.9rem;
+  color: rgba(51, 51, 51, 0.8);
+  margin-top: 1.2rem;
+}
+
+.footer-brand .btn {
+  margin-top: 1rem;
+}
+
+.footer-col h4 {
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 1.1rem;
+}
+
+.footer-col li {
+  margin-bottom: 0.9rem;
+  font-size: 0.9rem;
+  color: rgba(51, 51, 51, 0.85);
+}
+
+.footer-col li a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.footer-col li a:hover {
+  color: #495e57;
+}
+
+@media (max-width: 900px) {
+  .footer-inner {
+    grid-template-columns: 1fr;
+  }
+}

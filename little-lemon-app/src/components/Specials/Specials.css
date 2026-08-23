@@ -1,0 +1,83 @@
+.specials {
+  max-width: 846px;
+  margin: 0 auto;
+  padding: 3.5rem 2.5rem;
+}
+
+.specials-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.specials-header h2 {
+  font-family: "Markazi Text", serif;
+  font-weight: 600;
+  font-size: 2.5rem;
+}
+
+.specials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.special-card {
+  background-color: #edefee;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.special-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+.special-card-body {
+  padding: 1.4rem;
+}
+
+.special-card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.special-card-title h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.price {
+  color: #ee9972;
+  font-weight: 700;
+}
+
+.special-card-body p {
+  font-size: 0.9rem;
+  color: rgba(51, 51, 51, 0.8);
+  margin-top: 0.8rem;
+  line-height: 1.6;
+}
+
+.delivery-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-top: 1.2rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+
+@media (max-width: 900px) {
+  .specials-grid {
+    grid-template-columns: 1fr;
+  }
+}

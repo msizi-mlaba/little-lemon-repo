@@ -1,0 +1,78 @@
+.testimonials {
+  background-color: #edefee;
+  padding: 3.5rem 2.5rem;
+}
+
+.testimonials h2 {
+  font-family: "Markazi Text", serif;
+  font-weight: 600;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.testimonials-grid {
+  max-width: 846px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.2rem;
+}
+
+.testimonial-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 1.2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.testimonial-head {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #ee9972;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.name {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.stars {
+  color: #f4ce14;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+}
+
+.testimonial-card p {
+  font-size: 0.9rem;
+  color: rgba(51, 51, 51, 0.8);
+  margin-top: 0.8rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
