@@ -1,26 +1,13 @@
 // BookingForm.jsx
-//
-// This component renders the actual reservation form. It brings together:
-// - Formik (form state, validation, submit handling)
-// - useContext (read/write shared reservation data)
-// - useRef (grab a direct reference to a DOM input)
-// - useEffect (side effects: auto-focus on mount, sync times when date changes)
-// - props (receiving a callback function from its parent)
 
 import React, { useContext, useEffect, useRef } from "react";
 import { useFormik } from "formik"; // Formik's hook-based API
 // NOTE: this path now goes up TWO levels (../../) instead of one (../),
-// because this file moved from components/BookingForm.jsx into
-// components/BookingForm/BookingForm.jsx — one folder deeper than before.
+
 import { ReservationContext } from "../../context/ReservationContext";
 import "./BookingForm.css";
 
-// PROPS: this component receives a single prop called `onBooked`.
-// `onBooked` is a FUNCTION that was created in the PARENT component
-// (Reservations.jsx) and passed down to us. We don't know or care what
-// it does internally — we just call it when a booking succeeds. This is
-// the standard way a child component "talks back up" to its parent:
-// the parent hands down a function, the child calls it with data.
+
 function BookingForm({ onBooked }) {
   // useContext(ReservationContext) reaches up to the nearest
   // <ReservationContext.Provider> (set up in App.jsx) and pulls out
@@ -31,18 +18,14 @@ function BookingForm({ onBooked }) {
 
   // useRef(null) creates a mutable object: { current: null }.
   // Unlike useState, updating a ref does NOT cause a re-render.
-  // We'll attach this ref to the date <input> below (ref={dateInputRef})
-  // so React fills in `dateInputRef.current` with the real DOM node,
-  // letting us call native DOM methods on it (like .focus()).
+
   const dateInputRef = useRef(null);
 
   // useFormik is the hook version of Formik. It manages all the form's
   // moving parts for us: current field values, validation errors, which
-  // fields the user has already interacted with (touched), and the
-  // submit process — so we don't need a separate useState for every field.
+
   const formik = useFormik({
-    // initialValues: the starting value for every field when the form
-    // first renders (and also what it resets back to after a successful submit).
+
     initialValues: {
       date: "",
       time: "",
